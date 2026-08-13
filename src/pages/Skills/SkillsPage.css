@@ -1,0 +1,14 @@
+/* SkillsPage Dedicated CSS */
+
+.skills-page-wrapper {
+  padding: 60px 0 40px 0;
+}
+
+.skills-category-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
